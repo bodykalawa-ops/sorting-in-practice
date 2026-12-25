@@ -1,0 +1,8 @@
+bench
+bench_cg
+third_party/
+data/
+*.aux
+*.log
+*.out
+results/
